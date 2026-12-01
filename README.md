@@ -30,7 +30,7 @@ This project applies three machine learning techniques to the California Housing
 - Google Colab
 
 ## Notebook
-[Open the Google Colab Notebook][INSER(T_COLAB_LINK)](https://colab.research.google.com/drive/16qK8pQnDT56otY4ZLDRfDsQyeff9ELOL?usp=sharing)
+[Open the Google Colab Notebook](https://colab.research.google.com/drive/16qK8pQnDT56otY4ZLDRfDsQyeff9ELOL?usp=sharing)
 
 ## Dataset Source
 [California Housing Prices - Kaggle]([https://www.kaggle.com/datasets/camnugent/california-housing-prices](https://www.kaggle.com/datasets/camnugent/california-housing-prices))
